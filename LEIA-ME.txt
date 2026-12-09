@@ -1,0 +1,16 @@
+METAL RUSH — protótipo 0.1
+
+O que já funciona:
+- Cinco pistas e botões táteis.
+- Notas aleatórias, pontuação, combo e precisão.
+- Quatro níveis de dificuldade.
+- Efeito rítmico original sintetizado no navegador.
+- Layout adaptado para celular.
+
+Como testar:
+1. Extraia o ZIP.
+2. Abra index.html em um navegador moderno para testar.
+3. Para instalar como PWA no Android, publique os arquivos em um endereço HTTPS (por exemplo, GitHub Pages) e use "Instalar app" ou "Adicionar à tela inicial" no Chrome.
+
+Importante:
+Esta é a primeira versão jogável de protótipo, ainda não é um APK. A próxima etapa é empacotar o jogo para Android e substituir a sequência de teste por faixas originais completas ou músicas que você tenha direito de usar.

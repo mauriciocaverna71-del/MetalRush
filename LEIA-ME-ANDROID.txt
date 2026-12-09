@@ -1,0 +1,33 @@
+METAL RUSH — PACOTE ANDROID / PWA
+
+Este pacote prepara o Metal Rush 0.3 para hospedagem HTTPS e posterior conversão em APK.
+O jogo continua sendo a versão HTML original; não alterei suas músicas, regras ou jogabilidade.
+Foram acrescentados ícones, manifesto PWA completo e cache offline.
+
+ETAPA 1 — PUBLICAR NO GITHUB PELO CELULAR
+1. Entre em https://github.com e crie uma conta ou entre na sua.
+2. Crie um repositório novo chamado metal-rush.
+3. Deixe o repositório como Public.
+4. Use Add file > Upload files e envie TODOS os arquivos e a pasta icons deste pacote.
+   Atenção: index.html, manifest.webmanifest e sw.js devem ficar na raiz do repositório.
+5. Confirme em Commit changes.
+6. Abra Settings > Pages.
+7. Em Build and deployment, escolha Deploy from a branch.
+8. Selecione a branch main e a pasta /(root), depois Save.
+9. Aguarde a publicação. O GitHub mostrará um endereço parecido com:
+   https://SEU-USUARIO.github.io/metal-rush/
+
+ETAPA 2 — GERAR O APK
+1. Abra https://www.pwabuilder.com/
+2. Cole o endereço HTTPS publicado no GitHub Pages.
+3. Aguarde a análise do PWA.
+4. Escolha Package for Stores > Android.
+5. Siga as opções de empacotamento e gere o pacote Android.
+6. Se a ferramenta oferecer APK e AAB, escolha APK para instalar diretamente no seu aparelho.
+
+IMPORTANTE
+- Eu preparei os arquivos, mas não consigo assinar nem compilar um APK Android aqui porque este ambiente não tem Android SDK/Gradle configurado.
+- A etapa de hospedagem HTTPS e a geração do APK ainda precisam ser feitas no site.
+- Não compartilhe senhas ou códigos de acesso comigo.
+- O jogo gera o áudio em tempo real no navegador e guarda recordes no armazenamento local do app/navegador.
+- Depois de publicar, teste o link no Chrome Android antes de gerar o APK.
